@@ -57,3 +57,36 @@ console.log(selectedCities)
 var quesArr = ["This", "is", "my", "cat"]
 console.log(quesArr.join(""))
 // q13
+var devices=[]
+devices.push("Keyboard")
+devices.push("Mouse")
+devices.push("Printer")
+devices.push("Monitor")
+
+console.log("Out: " + devices.shift())
+console.log("Out: " + devices.shift())
+console.log("Out: " + devices.shift())
+console.log("Out: " + devices.shift())
+
+var devices2=[]
+
+devices2.push("Keyboard")
+devices2.push("Mouse")
+devices2.push("Printer")
+devices2.push("Monitor")
+
+console.log("Out: " + devices2.pop())
+console.log("Out: " + devices2.pop())
+console.log("Out: " + devices2.pop())
+console.log("Out: " + devices2.pop())
+
+// q14
+var phone=["Apple", "Samsung", "Motorolla", "Nokia", "Sony", "Haier"]
+document.write("<select>")
+document.write("<option>" + phone[0] + "</option>")
+document.write("<option>" + phone[1] + "</option>")
+document.write("<option>" + phone[2] + "</option>")
+document.write("<option>" + phone[3] + "</option>")
+document.write("<option>" + phone[4] + "</option>")
+document.write("<option>" + phone[5] + "</option>")
+document.write("</select>")
