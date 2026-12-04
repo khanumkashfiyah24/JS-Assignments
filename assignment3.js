@@ -65,7 +65,7 @@ var calculator=prompt("Enter any number")
 var other=prompt("Enter other number")
 var operator=prompt("Enter operator")
 
-if (operator==="+"){
+if (operator=="+"){
     var result= (+calculator) + (+other)
     alert("The result is " +result)
 }
@@ -86,7 +86,7 @@ var c = 12;
 if (c++ === 13) {
     alert("condition 1 is true")
 }
-if (c === 13) {
+if (c == 13) {
     alert("condition 2 is true")
 }
 if (++c < 14) {
@@ -98,7 +98,7 @@ if (c === 14) {
 var materialCost = 20000
 var laborCost = 2000
 var totalCost = materialCost + laborCost
-if (totalCost === laborCost + materialCost) {
+if (totalCost == laborCost + materialCost) {
     alert("The cost equals")
 }
 if (true) {
@@ -112,11 +112,11 @@ if ("car" < "cat") {
 }
 
 
-var sub1 = +prompt("Enter marks of subject 1:")
-var sub2 = +prompt("Enter marks of subject 2:")
-var sub3 = +prompt("Enter marks of subject 3:")
-var totalMarks = +prompt("Enter total marks:")
-var obtained = (sub1) + (sub2) + (sub3);
+var sub1 = prompt("Enter marks of subject 1:")
+var sub2 = prompt("Enter marks of subject 2:")
+var sub3 = prompt("Enter marks of subject 3:")
+var totalMarks = prompt("Enter total marks:")
+var obtained = (sub1) + (sub2) + (sub3)
 var percentage = (obtained / totalMarks) * 100
 var grade, remarks;
 if (percentage >= 80) {
@@ -138,11 +138,11 @@ document.write("Remarks: " + remarks + "<br>")
 
 var item1 = prompt("Enter name of item 1:")
 var item2 = prompt("Enter name of item 2:")
-var price1 = +prompt("Enter price of item 1:")
-var price2 = +prompt("Enter price of item 2:")
-var qty1 = +prompt("Enter quantity of item 1:")
-var qty2 = +prompt("Enter quantity of item 2:")
-var shipping = +prompt("Enter shipping charges:")
+var price1 =prompt("Enter price of item 1:")
+var price2 = prompt("Enter price of item 2:")
+var qty1 = prompt("Enter quantity of item 1:")
+var qty2 = prompt("Enter quantity of item 2:")
+var shipping = prompt("Enter shipping charges:")
 var total = (price1 * qty1) + (price2 * qty2) + shipping
 var discount = 0
 if (total > 2000) {
@@ -157,19 +157,19 @@ document.write("Discount: " + discount + "<br>")
 document.write("Total Cost: " + total + " PKR<br>")
 
 
-var secret = 7;
-var guess = +prompt("Guess a number between 1 to 10:")
-if (guess === secret) {
+var secret = 7
+var guess = prompt("Guess a number between 1 to 10:")
+if (guess = secret) {
     alert("Bingo! Correct answer")
-} else if (guess + 1 === secret) {
+} else if (guess + 1 == secret) {
     alert("Close enough to the correct answer")
 } else {
     alert("Try again!")
 }
 
 
-var num12 = +prompt("Enter a number:")
-if (num12 % 3 === 0) {
+var num12 =prompt("Enter a number:")
+if (num12 % 3 == 0) {
     alert("Number is divisible by 3")
 } else {
     alert("Number is NOT divisible by 3")
@@ -179,7 +179,7 @@ if (num12 % 3 === 0) {
 var teamAName = prompt("Enter name of Team A:")
 var teamAScore = +prompt("Enter score of Team A:")
 var teamBName = prompt("Enter name of Team B:")
-var teamBScore = +prompt("Enter score of Team B:")
+var teamBScore = prompt("Enter score of Team B:")
 if (teamAScore > teamBScore) {
     alert(teamAName + " has won the game!")
 } else if (teamBScore > teamAScore) {
@@ -190,28 +190,28 @@ if (teamAScore > teamBScore) {
 
 
 var strVar = "Hello"
-var numVar = 123;
+var numVar = 123
 var boolVar = true
-if (typeof strVar === "string") {
+if (typeof strVar == "string") {
     alert("String type variable")
 }
-if (typeof numVar === "number") {
+if (typeof numVar == "number") {
     alert("Number type variable")
 }
-if (typeof boolVar === "boolean") {
+if (typeof boolVar == "boolean") {
     alert("Boolean type variable")
 }
 
 
-var num15 = +prompt("Enter a number:")
-if (num15 % 2 === 0) {
+var num15 = prompt("Enter a number:")
+if (num15 % 2 == 0) {
     alert("Even number")
 } else {
     alert("Odd number")
 }
 
 
-var temp = +prompt("Enter temperature:")
+var temp = prompt("Enter temperature:")
 if (temp > 40) {
     alert("It is too hot outside.")
 } else if (temp > 30) {
@@ -223,19 +223,19 @@ if (temp > 40) {
 }
 
 
-var firstNum = +prompt("Enter first number:")
-var secondNum = +prompt("Enter second number:")
+var firstNum = prompt("Enter first number:")
+var secondNum = prompt("Enter second number:")
 var operation = prompt("Enter operation: + - * / %")
 var result;
-if (operation === "+") {
+if (operation == "+") {
     result = firstNum + secondNum
-} else if (operation === "-") {
+} else if (operation == "-") {
     result = firstNum - secondNum
-} else if (operation === "*") {
+} else if (operation == "*") {
     result = firstNum * secondNum
-} else if (operation === "/") {
+} else if (operation == "/") {
     result = firstNum / secondNum
-} else if (operation === "%") {
+} else if (operation == "%") {
     result = firstNum % secondNum
 } else {
     alert("Invalid operation")
@@ -244,16 +244,16 @@ alert("Result: " + result)
 
 
 var day = prompt("Enter day name:")
-if (day === "Monday" || day === "Tuesday" || day === "Wednesday" || day === "Thursday" || day === "Friday") {
+if (day == "Monday" || day == "Tuesday" || day == "Wednesday" || day == "Thursday" || day == "Friday") {
     alert("It's a week day")
-} else if (day === "Saturday") {
+} else if (day == "Saturday") {
     alert("It's weekend");
-} else if (day === "Sunday") {
+} else if (day == "Sunday") {
     alert("Yay! It's a holiday")
 }
 
 
-var score = +prompt("Enter your score:")
+var score = prompt("Enter your score:")
 if (score > 50) {
     alert("You are passed")
 } else {
@@ -261,8 +261,8 @@ if (score > 50) {
 }
 
 
-var n1 = +prompt("Enter first number:")
-var n2 = +prompt("Enter second number:")
+var n1 = prompt("Enter first number:")
+var n2 = prompt("Enter second number:")
 if (n1 > n2) {
     alert("The greater number of " + n1 + " and " + n2 + " is " + n1)
 } else if (n2 > n1) {
@@ -273,11 +273,11 @@ if (n1 > n2) {
 
 
 var lang = prompt("Enter language code: es / de / en")
-if (lang === "es") {
+if (lang == "es") {
     alert("Hola, Mundo")
-} else if (lang === "de") {
+} else if (lang == "de") {
     alert("Hallo, Welt")
-} else if (lang === "en") {
+} else if (lang == "en") {
     alert("Hello, World")
 } else {
     alert("Hello, World")
@@ -296,7 +296,7 @@ if (num22 > 0) {
 
 var noun = prompt("Enter a noun:")
 var number = +prompt("Enter a number:")
-if (number === 1) {
+if (number == 1) {
     alert(number + " " + noun)
 } else {
     alert(number + " " + noun + "s")
