@@ -46,12 +46,12 @@ document.write("4 x 9 = " +table9+ "<br>")
 var table10=4
 table10*=10
 document.write("4 x 10 = " +table10+ "<br> <br>")
-var celsius = 12;
-var fahrenheit = (celsius * 9 / 5) + 32;
+var celsius = 12
+var fahrenheit = (celsius * 9 / 5) + 32
 document.write(celsius + "°C is " + fahrenheit + "°F" + "<br>")
 
-var fahrenheit2 = 68;
-var celsius2 = (fahrenheit2 - 32) * 5 / 9;
+var fahrenheit2 = 68
+var celsius2 = (fahrenheit2 - 32) * 5 / 9
 document.write(fahrenheit2 + "°F is " + celsius2 + "°C" + "<br>")
 var price1=560
 var price2=200
@@ -93,9 +93,9 @@ document.write("<h1>The Geometrizer</h1>")
 document.write("Radius of a circle:" +radius+ "<br>")
 document.write("The circumference is:" +circumference+ "<br>")
 document.write("The area is :" +area+ "<br> <br>")
-var a = 10;
+var a = 10
 
-document.write("Result: <br>");
+document.write("Result: <br>")
 document.write("The value of a is: " + a + "<br>")
 document.write("........................................ <br><br>")
 
@@ -111,7 +111,7 @@ document.write("Now the value of a is: " + a + "<br><br>")
 document.write("The value of a-- is: " + (a--) + "<br>")
 document.write("Now the value of a is: " + a + "<br><br>")
 
-var a = 2, b = 1;
+var a = 2, b = 1
 var result = --a - --b + ++b + b--
 
 document.write("a is " + a + "<br>")
@@ -123,7 +123,7 @@ var currentAge = 15
 var maxAge = 85
 var amountPerDay = 2
 
-var totalNeeded = (maxAge - currentAge) * amountPerDay;
+var totalNeeded = (maxAge - currentAge) * amountPerDay
 
 document.write("<h1>The Lifetime Supply Calculator</h1>")
 document.write("Favorite Snack: " + favoriteSnack + "<br>")

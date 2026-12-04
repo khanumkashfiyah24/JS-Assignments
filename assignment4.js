@@ -1,7 +1,7 @@
 // q1
 var studentsName=[]
 // q2
-var studentsName2= new Array();
+var studentsName2= new Array()
 // q3
 var stringsArray=["Apple", "Mango", "Banana",]
 // q4

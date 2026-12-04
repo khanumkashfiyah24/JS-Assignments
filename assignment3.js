@@ -177,7 +177,7 @@ if (num12 % 3 == 0) {
 
 
 var teamAName = prompt("Enter name of Team A:")
-var teamAScore = +prompt("Enter score of Team A:")
+var teamAScore = prompt("Enter score of Team A:")
 var teamBName = prompt("Enter name of Team B:")
 var teamBScore = prompt("Enter score of Team B:")
 if (teamAScore > teamBScore) {
@@ -226,7 +226,7 @@ if (temp > 40) {
 var firstNum = prompt("Enter first number:")
 var secondNum = prompt("Enter second number:")
 var operation = prompt("Enter operation: + - * / %")
-var result;
+var result
 if (operation == "+") {
     result = firstNum + secondNum
 } else if (operation == "-") {
@@ -284,7 +284,7 @@ if (lang == "es") {
 }
 
 
-var num22 = +prompt("Enter a number:")
+var num22 = prompt("Enter a number:")
 if (num22 > 0) {
     alert("Positive number")
 } else if (num22 < 0) {
@@ -295,7 +295,7 @@ if (num22 > 0) {
 
 
 var noun = prompt("Enter a noun:")
-var number = +prompt("Enter a number:")
+var number = prompt("Enter a number:")
 if (number == 1) {
     alert(number + " " + noun)
 } else {

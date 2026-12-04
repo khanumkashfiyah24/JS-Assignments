@@ -27,6 +27,15 @@ var name=prompt("Enter your name")
 if(name == "Sara"){
     alert("Hi! Dear Sara")
 }
+//q5
+var inp=prompt("Enter a number to check")
+switch(inp % 3){
+  case 0:
+    console.log("Divisible by 3")
+    break;
+  default:
+    console.log("Not divisible by 3")
+}
 //q6
 var character=prompt("Enter any character")
 if (character>= "0" && character<= "9"){
@@ -40,6 +49,27 @@ else if (character>= "a" && character<= "z"){
 }
 else{
   alert("It is a Special Character")
+}
+//q7
+var calculator=Number(prompt("Enter first number"))
+var calculator2=Number(prompt("Enter second number"))
+var operate=prompt("Enter +, -, /, *")
+var result
+switch(operate){
+  case "+":
+    result = calculator + calculator2
+    break;
+  case "-":
+    result = calculator - calculator2
+    break;
+  case "*":
+    result = calculator * calculator2
+    break;
+  case "/":
+    result = calculator % calculator2
+    break;
+  default:
+    result = "Invalid"
 }
 //q8
 var time=prompt("Enter a time in 24 hours format")
@@ -57,4 +87,19 @@ else if (time >= 2100 && time <= 2359){
 }
 else{
   alert("Invalid Time")
+}
+console.log(result)
+//q9
+var calendar=prompt("Enter a year in YYYY format")
+if (calendar % 400 == 0 ){
+    console.log(calendar + " is a leap year.")
+}
+else if(calendar % 4 == 0){
+    console.log(calendar + "is a leap year")
+}
+else if(calendar % 100 == 0){
+  console.log(calendar + "it is a leap year" )
+}
+else{
+    console.log(calendar + " is not a leap year.")
 }
