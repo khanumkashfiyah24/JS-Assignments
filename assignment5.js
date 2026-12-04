@@ -92,14 +92,82 @@ console.log(result)
 //q9
 var calendar=prompt("Enter a year in YYYY format")
 if (calendar % 400 == 0 ){
-    console.log(calendar + " is a leap year.")
+    alert(calendar + " is a leap year.")
 }
 else if(calendar % 4 == 0){
-    console.log(calendar + "is a leap year")
+    alert(calendar + " is a leap year")
 }
 else if(calendar % 100 == 0){
-  console.log(calendar + "it is a leap year" )
+  alert(calendar + " it's not a leap year" )
 }
 else{
-    console.log(calendar + " is not a leap year.")
+    alert(calendar + " is not a leap year.")
+}
+//q10
+var myPassword=1234
+var userPassword=prompt("Enter password here")
+if (userPassword == "") {
+  alert("Please enter your password")
+}
+else if(userPassword == myPassword){
+  alert("Correct! the password you entered matches the original one")
+}
+else{
+  alert("Incorrect password")
+}
+//q11
+var firstName= "Ali"
+if (firstName == "Fahad") {
+  document.write("Hello Fahad")
+}
+else{
+  document.write("You are not Fahad")
+}
+//q12
+var greeting; 
+var hour = 13; 
+if (hour < 18) { 
+greeting = "Good day"
+}
+else{ 
+greeting = "Good evening"
+} 
+//q13
+var num1=prompt("Enter a number for comparison")
+var num2=prompt("Enter the second one")
+if (num1 > num2) {
+  alert(num1 + " is greater")
+}
+else if(num2 > num1){
+  alert( num2 + " is greater")
+}
+else(
+  alert("Both numbers are equal")
+)
+//q14
+var integer=prompt("Enter any integer")
+if (integer > 0){
+  alert("Number is positive")
+}
+else if(integer < 0){
+  alert("Number is negative")
+}
+else{
+  alert("It's Zero")
+}
+//q15
+var charac=prompt("Enter any sound to check vowels")
+if (charac == "a" || charac == "e" || charac == "i" || charac == "o" || charac == "u"){
+  alert("It's a vowel")
+}
+else{
+  alert("It's not a vowel")
+}
+//q16
+var userHour=prompt("What the current hour is?")
+if (userHour >= 6 && userHour <=9){
+  alert("Breakfast is served")
+}
+else if(userHour >= 11 && userHour <=1){
+  alert("Time for Lunch")
 }
