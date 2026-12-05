@@ -171,3 +171,86 @@ if (userHour >= 6 && userHour <=9){
 else if(userHour >= 11 && userHour <=1){
   alert("Time for Lunch")
 }
+else if(userHour >= 5 && userHour <= 8){
+  alert("It's dinner time")
+}
+else{
+  alert("Sorry, you'll have to wait, or go get a snack.")
+}
+//q17
+var strVariable = "Hello"
+var numVariable = 123
+var boolVariable = true
+if (typeof strVariable == "string") {
+    alert("String type variable")
+}
+else if (typeof numVariable == "number") {
+    alert("Number type variable")
+}
+else if (typeof boolVariable == "boolean") {
+    alert("Boolean type variable")
+}
+else{
+  alert("undefined")
+}
+//q18
+var check=10
+var check1=8
+if (check != check1) {
+  console.log("True")
+}
+//q19
+var month=prompt("Enter the number of month")
+month = Number(month)
+switch(month){
+  case 1 :
+  console.log("January")
+  break;
+
+  case 2 :
+  console.log("February")
+  break;
+
+  case 3 :
+  console.log("March")
+  break;
+
+  case 4 :
+  console.log("April")
+  break;
+
+  case 5 :
+  console.log("May")
+  break;
+
+  case 6 :
+  console.log("June")
+  break;
+
+  case 7 :
+  console.log("July")
+  break;
+
+  case 8 :
+  console.log("August")
+  break;
+
+  case 9 :
+  console.log("September")
+  break;
+
+  case 10 :
+  console.log("October")
+  break;
+
+  case 11 :
+  console.log("November")
+  break;
+
+  case 12 :
+  console.log("December")
+  break;
+
+  default:
+    console.log("invalid month")
+}
