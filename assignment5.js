@@ -242,7 +242,7 @@ switch(month){
   case 10 :
   console.log("October")
   break;
-
+ 
   case 11 :
   console.log("November")
   break;
@@ -253,4 +253,31 @@ switch(month){
 
   default:
     console.log("invalid month")
+}
+// table of 2
+// var table=2
+// for(var i = 1; i<=10; i++){
+//   document.write(table + "x" + i + "=" + (table * i) + "<br>")
+// }
+// reverse table
+var table=2
+for(var i = 10; i>=1; i--){
+  document.write("<br>" + table + "x" + i + "=" + (table * i) + "<br>")
+}
+//user se input lekr desired table print kiya h
+var multiply= prompt("Enter a number to print it's table")
+for(var i = 1; i<=10; i++){
+  console.log(multiply + "x" + i + "=" + i * multiply)
+}
+//run array through loop
+var arr=["Apple" , "Mango" , "Banana" , "Orange"]
+for(var i = 0; i < arr.length; i++){
+  console.log(arr[i])
+}
+//while loop
+var anyValue= 6
+var i = 1
+while(i <= 10){
+  console.log(anyValue + "x" + i + "=" + anyValue * i)
+  i++;
 }
