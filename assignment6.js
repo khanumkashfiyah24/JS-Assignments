@@ -179,3 +179,19 @@ for(var i = 1; i <= 7; i +=2){
 document.write("The product of the odd integers from 1 to 7 is " + product)
 //q19
 document.write("<h4>Question: 19</h4>")
+var stars = prompt("Enter initial number of stars")
+for(var i = stars; i >= 1; i--){
+    for(var j = 1; j <= i; j++){
+        document.write("*")
+    }
+    document.write("<br>")
+}
+//q20
+document.write("<h4>Question: 20</h4>")
+var lines = prompt("Enter number of lines")
+for(var i = 1; i <= lines; i++){
+    for(var j = 1; j <= 5; j++){
+        document.write("*")
+    }
+    document.write("<br>")
+}
