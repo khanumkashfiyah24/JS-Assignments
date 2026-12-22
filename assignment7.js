@@ -69,3 +69,19 @@ for(var i = 0; i < products.length; i++){
     }
 }
 //q6
+ var employees = [ 
+{ name: "Ali", salary: 30000, experience: 2 }, 
+{ name: "Sara", salary: 50000, experience: 5 }, 
+{ name: "Ahmed", salary: 40000, experience: 1 }, 
+{ name: "Zain", salary: 60000, experience: 7 } 
+]
+for(var i = 0; i < employees.length; i++){
+    var bonus
+    if (employees[i].experience >= 5) {
+        bonus = employees[i].salary * o.20
+    }
+    else{
+        bonus = employees[i].salary * 0.10
+    }
+    console.log(employees[i].name + " Bonus: " + bonus) 
+}
