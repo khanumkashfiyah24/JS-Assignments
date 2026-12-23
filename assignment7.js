@@ -86,18 +86,48 @@ for(var i = 0; i < employees.length; i++){
     console.log(employees[i].name + " Bonus: " + bonus) 
 }
 //q7
-// var products = [ 
-// { name: "Phone", price: 50000 }
-// { name: "Laptop", price: 120000 }
-// { name: "Tablet", price: 40000 }, 
-// { name: "PC", price: 90000 } 
-// ];
-function greet(name){
-    console.log( "Hello " + name)
+var products = [ 
+{ name: "Phone", price: 50000 },
+{ name: "Laptop", price: 120000 },
+{ name: "Tablet", price: 40000 }, 
+{ name: "PC", price: 90000 } 
+]
+var mostExpensive = products[0]
+for(var i = 0; i < products.length; i++){
+    if (products[i].price > mostExpensive.price) {
+        mostExpensive = products[i]
+    }
 }
-greet("Faris")
-function add(a, b){
-    console.log(a + b)
+console.log("Product: " + mostExpensive.name)
+console.log("Price: " + mostExpensive.price)
+//q8
+
+var cart = [
+    { name: "Shirt", price: 1500, quantity: 2 },
+    { name: "Shoes", price: 4000, quantity: 1 },
+    { name: "Watch", price: 2500, quantity: 3 },
+    { name: "Cap", price: 500, quantity: 2 }
+];
+
+var total = 0
+
+for (var i = 0; i < cart.length; i++) {
+
+    var productTotal = cart[i].price * cart[i].quantity
+
+    console.log(cart[i].name, productTotal)
+
+    total = total + productTotal
 }
-add(10, 40)
-add(23, 7)
+
+console.log("Cart Total:"+  total)
+
+if (total > 10000) {
+    var discount = total * 0.10
+    var finalAmount = total - discount
+
+    console.log("Discount:", discount)
+    console.log("Final Payable Amount:", finalAmount)
+} else {
+    console.log("Final Payable Amount:", total)
+}
